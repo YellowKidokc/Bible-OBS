@@ -1,0 +1,10 @@
+{
+  "id": "bible-study-uuid",
+  "name": "Bible Study UUID",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Import and navigate the Bible with UUID-based wikilinks. Verse notes, people, places, topics, commentary — all interconnected.",
+  "author": "David Lee",
+  "authorUrl": "https://theophysics.pro",
+  "isDesktopOnly": false
+}

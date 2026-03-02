@@ -1,0 +1,19 @@
+/* Bible Study UUID Plugin Styles */
+
+.bible-verse-suggestion-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.bible-verse-suggestion-text {
+  color: var(--text-muted);
+  font-size: 0.85em;
+  display: block;
+  margin-top: 2px;
+}
+
+/* Import progress notice styling */
+.notice.bible-import-notice {
+  background-color: var(--background-primary-alt);
+  border-left: 3px solid var(--interactive-accent);
+}
